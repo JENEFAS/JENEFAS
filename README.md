@@ -97,10 +97,6 @@ I am interested in academic research and contributing to emerging technologies.
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JENEFAS&show_icons=true&theme=tokyonight)
-
 ## 🔥 Contribution Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=JENEFAS&theme=tokyonight)
