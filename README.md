@@ -94,3 +94,17 @@ I am interested in academic research and contributing to emerging technologies.
 ## 📫 Connect With Me
 
 - GitHub: [@JENEFAS](https://github.com/JENEFAS)
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JENEFAS&show_icons=true&theme=tokyonight)
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=JENEFAS&theme=tokyonight)
+
+---
+
+*Thank you for visiting my profile! ⭐*
